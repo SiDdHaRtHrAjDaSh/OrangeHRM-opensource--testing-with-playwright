@@ -1,0 +1,7 @@
+{
+    "validJob": {
+        "jobTitle": "Test Job Title",
+        "jobDescription": "This is a test job description.",
+        "note": "This is a test note for the job."
+    }
+}

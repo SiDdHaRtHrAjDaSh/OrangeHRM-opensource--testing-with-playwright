@@ -1,0 +1,58 @@
+{
+  "formChecks": {
+    "validForm": {
+      "userRole": "Admin",
+      "employeeName": "Orange Test",
+      "username": "testuser123",
+      "status": "Enabled",
+      "password": "TestPassword123",
+      "confirmPassword": "TestPassword123"
+    },
+    "invalidForm": {
+      "userRole": "",
+      "employeeName": "",
+      "username": "",
+      "status": "",
+      "password": "",
+      "confirmPassword": ""
+    }
+  },
+  "passwordChecks": {
+    "correctPassword": {
+      "password": "TestPassword123",
+      "confirmPassword": "TestPassword123"
+    },
+    "incorrectPassword": {
+      "password": "TestPassword123",
+      "confirmPassword": "WrongPassword123"
+    },
+    "invalidPassword": {
+      "password": "short",
+      "confirmPassword": "short"
+    },
+    "invalidPassword2": {
+      "password": "alllowercase",
+      "confirmPassword": "alllowercase"
+    },
+    "invalidPassword3": {
+      "password": "1234567",
+      "confirmPassword": "1234567"
+    },
+    "weakPassword": {
+      "password": "1234567a",
+      "confirmPassword": "1234567a"
+    },
+    "strongPassword": {
+      "password": "abcde@^5$dhw88",
+      "confirmPassword": "abcde@^5$dhw88"
+    }
+  },
+  "usernameChecks": {
+    "invalidUsername": {
+      "username": "user"
+    },
+    "validUsername": {
+      "username": "test user"
+    }
+  }
+}

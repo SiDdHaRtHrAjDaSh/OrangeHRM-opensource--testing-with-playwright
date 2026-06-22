@@ -1,0 +1,23 @@
+{
+  "adminUser": {
+    "username": "Admin",
+    "userRole": "Admin",
+    "employeeName": "Orange Test",
+    "status": "Enabled"
+  },
+  "searchUsers": [
+    {
+      "username": "Admin",
+      "userRole": "Admin",
+      "status": "Enabled"
+    }
+],
+    "newUser": {
+    "userRole": "ESS",
+    "employeeName": "Linda Anderson",
+    "status": "Enabled",
+    "username": "testuser001",
+    "password": "Password123!"
+  }
+  
+}
